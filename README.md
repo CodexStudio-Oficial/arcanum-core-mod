@@ -58,9 +58,14 @@ Por isso, algumas funcionalidades podem depender de configurações, recursos, m
 
 ## 📜 Licença
 
-Este projeto é de uso interno do **Arcanum SMP**.
+Este projeto é proprietário e pertence ao **Codex Studio / Arcanum SMP**.
 
-O uso, modificação, redistribuição ou reaproveitamento do código sem autorização não é permitido.
+O código, sistemas, mecânicas, assets e qualquer outro material presente neste repositório não podem ser copiadosas, modificados, redistribuídos, reutilizados ou aplicados em outros projetos sem autorização prévia.
+
+A presença pública deste repositório no GitHub não concede permissão de uso, modificação ou distribuição.
+
+Consulte o arquivo [LICENSE](./LICENSE) para mais informações.
+
 
 ---
 
